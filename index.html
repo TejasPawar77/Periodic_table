@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- https://codepen.io/Tejas-Pawar-the-bold/pen/ByLRzgR -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Periodic table</h1>
+
+        <table>
+            <tr>
+                <td class="dianonmetal "><span id="num">1</span><span id="ele">H</span></td>
+                <td colspan="16"></td>
+                <td class="nobalgas"><span id="num">2</span><span id="ele">He</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">3</span><span id="ele">LI</span></td>
+                <td class="alkaline"><span id="num">4</span><span id="ele">Be</span></td>
+                <td colspan="10"></td>
+                <td class="metalloid"><span id="num">5</span><span id="ele">B</span></td>
+                <td class="polyatom"><span id="num">6</span><span id="ele">C</span></td>
+                <td class="dianonmetal"><span id="num">7</span><span id="ele">N</span></td>
+                <td class="dianonmetal"><span id="num">8</span><span id="ele">O</span></td>
+                <td class="dianonmetal"><span id="num">9</span><span id="ele">F</span></td>
+                <td class="nobalgas"><span id="num">10</span><span id="ele">Ne</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">11</span><span id="ele">Na</span></td>
+                <td class="alkaline"><span id="num">12</span><span id="ele">Mg</span></td>
+                <td colspan="10"></td>
+                <td class="posttransition"><span id="num">13</span><span id="ele">Al</span></td>
+                <td class="metalloid"><span id="num">14</span><span id="ele">Si</span></td>
+                <td class="polyatom"><span id="num">15</span><span id="ele">P</span></td>
+                <td class="polyatom"><span id="num">16</span><span id="ele">S</span></td>
+                <td class="dianonmetal"><span id="num">17</span><span id="ele">Cl</span></td>
+                <td class="nobalgas"><span id="num">18</span><span id="ele">Ar</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">19</span><span id="ele">K</span></td>
+                <td class="alkaline"><span id="num">20</span><span id="ele">Ca</span></td>
+                <td class="transitionmetal"><span id="num">21</span><span id="ele">Sc</span></td>
+                <td class="transitionmetal"><span id="num">22</span><span id="ele">Ti</span></td>
+                <td class="transitionmetal"><span id="num">23</span><span id="ele">V</span></td>
+                <td class="transitionmetal"><span id="num">24</span><span id="ele">Cr</span></td>
+                <td class="transitionmetal"><span id="num">25</span><span id="ele">Mn</span></td>
+                <td class="transitionmetal"><span id="num">26</span><span id="ele">Fe</span></td>
+                <td class="transitionmetal"><span id="num">27</span><span id="ele">Co</span></td>
+                <td class="transitionmetal"><span id="num">28</span><span id="ele">Ni</span></td>
+                <td class="transitionmetal"><span id="num">29</span><span id="ele">Cu</span></td>
+                <td class="transitionmetal"><span id="num">30</span><span id="ele">Zn</span></td>
+                <td class="posttransition"><span id="num">31</span><span id="ele">Ga</span></td>
+                <td class="metalloid"><span id="num">32</span><span id="ele">Ge</span></td>
+                <td class="metalloid"><span id="num">33</span><span id="ele">As</span></td>
+                <td class="polyatom"><span id="num">34</span><span id="ele">Se</span></td>
+                <td class="dianonmetal"><span id="num">35</span><span id="ele">Br</span></td>
+                <td class="nobalgas"><span id="num">36</span><span id="ele">Kr</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">37</span><span id="ele">Rb</span></td>
+                <td class="alkaline"><span id="num">38</span><span id="ele">Sr</span></td>
+                <td class="transitionmetal"><span id="num">39</span><span id="ele">Y</span></td>
+                <td class="transitionmetal"><span id="num">40</span><span id="ele">Zr</span></td>
+                <td class="transitionmetal"><span id="num">41</span><span id="ele">Nb</span></td>
+                <td class="transitionmetal"><span id="num">42</span><span id="ele">Mo</span></td>
+                <td class="transitionmetal"><span id="num">43</span><span id="ele">Tc</span></td>
+                <td class="transitionmetal"><span id="num">44</span><span id="ele">Ru</span></td>
+                <td class="transitionmetal"><span id="num">45</span><span id="ele">Rh</span></td>
+                <td class="transitionmetal"><span id="num">46</span><span id="ele">Pd</span></td>
+                <td class="transitionmetal"><span id="num">47</span><span id="ele">Ag</span></td>
+                <td class="transitionmetal"><span id="num">48</span><span id="ele">Cd</span></td>
+                <td class="posttransition"><span id="num">49</span><span id="ele">In</span></td>
+                <td class="posttransition"><span id="num">50</span><span id="ele">Sn</span></td>
+                <td class="metalloid"><span id="num">51</span><span id="ele">Sb</span></td>
+                <td class="metalloid"><span id="num">52</span><span id="ele">Te</span></td>
+                <td class="alkali"><span id="num">53</span><span id="ele">I</span></td>
+                <td class="nobalgas"><span id="num">54</span><span id="ele">Xe</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">55</span><span id="ele">Cs</span></td>
+                <td class="alkaline"><span id="num">56</span><span id="ele">Ba</span></td>
+                <td class="lanthanide"><span id="num">51-71</span></td>
+                <td class="transitionmetal"><span id="num">72</span><span id="ele">Hf</span></td>
+                <td class="transitionmetal"><span id="num">73</span><span id="ele">Ta</span></td>
+                <td class="transitionmetal"><span id="num">74</span><span id="ele">W</span></td>
+                <td class="transitionmetal"><span id="num">75</span><span id="ele">Re</span></td>
+                <td class="transitionmetal"><span id="num">76</span><span id="ele">Os</span></td>
+                <td class="transitionmetal"><span id="num">77</span><span id="ele">Ir</span></td>
+                <td class="transitionmetal"><span id="num">78</span><span id="ele">Pt</span></td>
+                <td class="transitionmetal"><span id="num">79</span><span id="ele">Au</span></td>
+                <td class="transitionmetal"><span id="num">80</span><span id="ele">Hg</span></td>
+                <td class="posttransition"><span id="num">81</span><span id="ele">Ti</span></td>
+                <td class="posttransition"><span id="num">82</span><span id="ele">Pb</span></td>
+                <td class="posttransition"><span id="num">83</span><span id="ele">Bi</span></td>
+                <td class="posttransition"><span id="num">84</span><span id="ele">Po</span></td>
+                <td class="metalloid"><span id="num">85</span><span id="ele">At</span></td>
+                <td class="nobalgas"><span id="num">86</span><span id="ele">Rn</span></td>
+            </tr>
+            <tr>
+                <td class="alkali"><span id="num">87</span><span id="ele">Fr</span></td>
+                <td class="alkaline"><span id="num">88</span><span id="ele">Ra</span></td>
+                <td class="actinide"><span id="num">89-103</span></td>
+                <td class="transitionmetal"><span id="num">104</span><span id="ele">Rf</span></td>
+                <td class="transitionmetal"><span id="num">105</span><span id="ele">Db</span></td>
+                <td class="transitionmetal"><span id="num">106</span><span id="ele">Sg</span></td>
+                <td class="transitionmetal"><span id="num">107</span><span id="ele">Bh</span></td>
+                <td class="transitionmetal"><span id="num">108</span><span id="ele">Hs</span></td>
+                <td class="transitionmetal"><span id="num">109</span><span id="ele">Mt</span></td>
+                <td class="transitionmetal"><span id="num">110</span><span id="ele">Ds</span></td>
+                <td class="transitionmetal"><span id="num">111</span><span id="ele">Rg</span></td>
+                <td class="transitionmetal"><span id="num">112</span><span id="ele">Cn</span></td>
+                <td class="transitionmetal"><span id="num">113</span><span id="ele">Nh</span></td>
+                <td class="posttransition"><span id="num">114</span><span id="ele">Fl</span></td>
+                <td class="posttransition"><span id="num">115</span><span id="ele">Mc</span></td>
+                <td class="posttransition"><span id="num">116</span><span id="ele">Lv</span></td>
+                <td class="metalloid"><span id="num">117</span><span id="ele">Ts</span></td>
+                <td class="nobalgas"><span id="num">118</span><span id="ele">Og</span></td>
+            </tr>
+            <tr>
+                <td colspan="2"></td>
+                <td class="lanthanide"><span id="num">57</span><span id="ele">La</span></td>
+                <td class="lanthanide"><span id="num">58</span><span id="ele">Ce</span></td>
+                <td class="lanthanide"><span id="num">59</span><span id="ele">Pr</span></td>
+                <td class="lanthanide"><span id="num">60</span><span id="ele">Nd</span></td>
+                <td class="lanthanide"><span id="num">61</span><span id="ele">Pm</span></td>
+                <td class="lanthanide"><span id="num">62</span><span id="ele">Sm</span></td>
+                <td class="lanthanide"><span id="num">63</span><span id="ele">Eu</span></td>
+                <td class="lanthanide"><span id="num">64</span><span id="ele">Gb</span></td>
+                <td class="lanthanide"><span id="num">65</span><span id="ele">Tb</span></td>
+                <td class="lanthanide"><span id="num">66</span><span id="ele">Dy</span></td>
+                <td class="lanthanide"><span id="num">67</span><span id="ele">Ho</span></td>
+                <td class="lanthanide"><span id="num">68</span><span id="ele">Er</span></td>
+                <td class="lanthanide"><span id="num">69</span><span id="ele">Tm</span></td>
+                <td class="lanthanide"><span id="num">70</span><span id="ele">Yb</span></td>
+                <td class="lanthanide"><span id="num">71</span><span id="ele">Lu</span></td>
+            </tr>
+            <tr>
+                <td colspan="2"></td>
+                <td class="actinide"><span id="num">89</span><span id="ele">Ac</span></td>
+                <td class="actinide"><span id="num">90</span><span id="ele">Th</span></td>
+                <td class="actinide"><span id="num">91</span><span id="ele">Pa</span></td>
+                <td class="actinide"><span id="num">92</span><span id="ele">U</span></td>
+                <td class="actinide"><span id="num">93</span><span id="ele">Np</span></td>
+                <td class="actinide"><span id="num">94</span><span id="ele">Pu</span></td>
+                <td class="actinide"><span id="num">95</span><span id="ele">Am</span></td>
+                <td class="actinide"><span id="num">96</span><span id="ele">Cm</span></td>
+                <td class="actinide"><span id="num">97</span><span id="ele">Bk</span></td>
+                <td class="actinide"><span id="num">98</span><span id="ele">Cf</span></td>
+                <td class="actinide"><span id="num">99</span><span id="ele">Es</span></td>
+                <td class="actinide"><span id="num">100</span>
+                    <spa id="ele" n>Fm</span>
+                </td>
+                <td class="actinide"><span id="num">101</span>
+                    <spa id="ele" n>Md</span>
+                </td>
+                <td class="actinide"><span id="num">102</span>
+                    <spa id="ele" n>No</span>
+                </td>
+                <td class="actinide"><span id="num">103</span>
+                    <spa id="ele" n>Lr</span>
+                </td>
+            </tr>
+        </table>
+
+        <div class="navbar">
+            <div class="buttons" id="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="buttons">
+                <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <div class="buttons">
+                <i class="fa-solid fa-share-nodes"></i>
+            </div>
+        </div>
+
+        <div class="identity">
+            <h3>Categories</h3>
+            <div class="colors">
+                <div class="unit">
+                    <div class="box dianonmetal"></div>
+                    <p>Diatomic Nonmetal</p>
+                </div>
+                <div class="unit">
+                    <div class="box nobalgas"></div>
+                    <p>Noble Gas</p>
+                </div>
+                <div class="unit">
+                    <div class="box polyatom"></div>
+                    <p>Polyatomic Nonmetal</p>
+                </div>
+
+                <div class="unit">
+                    <div class="box alkali"></div>
+                    <p>Alkali Metal</p>
+                </div>
+                <div class="unit">
+                    <div class="box alkaline"></div>
+                    <p>Alkaline Earth</p>
+                </div>
+                <div class="unit">
+                    <div class="box transitionmetal"></div>
+                    <p>Transition Metal</p>
+                </div>
+
+                <div class="unit">
+                    <div class="box posttransition"></div>
+                    <p>Post-Transition</p>
+                </div>
+                <div class="unit">
+                    <div class="box metalloid"></div>
+                    <p>Metalloid</p>
+                </div>
+                <div class="unit">
+                    <div class="box lanthanide"></div>
+                    <p>Lanthanide</p>
+                </div>
+
+                <div class="unit">
+                    <div class="box actinide"></div>
+                    <p>Actinide</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="elementSearch" class="searchbar" placeholder="Search an element...">
+            <i class="fa-solid fa-xmark cross-icon"></i>
+        </div>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
